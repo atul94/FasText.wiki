@@ -9,6 +9,8 @@ The following code is an implementation of the ICCV 2015 paper, [FASText: Effici
 3)We find a threshold matrix for the SEKs and SBKs, then we apply a standard floodfill algorithm to colour the text part red(in our case).
 
 Note: As of now we are applying the floodfill separately for the bright points and the dark points
-Results:
 
-![Test image 1](https://goo.gl/photos/ASLBUk13akyZZWw97)  
+**Results:**
+
+[Result album](https://drive.google.com/folderview?id=0B4717ynAzSKOZGs0Tko5V1U0Q1U&usp=sharing)
+
